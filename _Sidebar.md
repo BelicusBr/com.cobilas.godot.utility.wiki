@@ -1,4 +1,4 @@
 # Classes
 - [RunTimeInitialization](RunTimeInitialization)
-- - [RunTimeInitializationClass](RunTimeInitializationClass)
+- - [RunTimeInitializationClass](RunTimeInitialization/RunTimeInitializationClass)
 - [CoroutineManager](CoroutineManager)

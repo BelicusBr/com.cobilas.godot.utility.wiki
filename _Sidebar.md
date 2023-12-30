@@ -2,4 +2,5 @@
 - [RunTimeInitialization](RunTimeInitialization)
 - - [RunTimeInitializationClass](RunTimeInitialization#RunTimeInitializationClass)
 - [CoroutineManager](CoroutineManager)
+- - [IYield Classes](CoroutineManager#iyield-classes)
 - - [Stop coroutines](CoroutineManager#Stop-coroutines)

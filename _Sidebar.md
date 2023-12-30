@@ -2,3 +2,4 @@
 - [RunTimeInitialization](RunTimeInitialization)
 - - [RunTimeInitializationClass](RunTimeInitialization#RunTimeInitializationClass)
 - [CoroutineManager](CoroutineManager)
+- - [Stop coroutines](CoroutineManager#Stop coroutines)

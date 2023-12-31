@@ -3,10 +3,10 @@ The package contains utility classes in csharp for godot engine(Godot3.5)
 To include the package, open the `.csproj` file and add it.
 ```xml
 <ItemGroup>
-  <PackageReference Include="Cobilas.Godot.Utility" Version="1.1.1" />
+  <PackageReference Include="Cobilas.Godot.Utility" Version="1.1.2" />
 </ItemGroup>
 ```
 Or use command line.
 ```
-dotnet add package Cobilas.Godot.Utility --version 1.1.1
+dotnet add package Cobilas.Godot.Utility --version 1.1.2
 ```

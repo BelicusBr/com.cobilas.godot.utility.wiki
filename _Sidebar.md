@@ -14,3 +14,4 @@
 - - - [GDFile.Read()](GDDirectory#read)
 - - - [GDFile.Write(byte[])](GDDirectory#writebyte)
 - [Screen](Screen)
+- [InputKeyBoard](InputKeyBoard)

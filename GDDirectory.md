@@ -12,8 +12,8 @@ The `GDDirectory` class obtains all or part of the directories present in the ga
 
 | Methods | Description |
 |---|---|
-| GDDirectory GDDirectory.[GetGDDirectory()](#getgddirectory) | Gets the <kbd>res://</kbd> directory. The <kbd>res://</kbd> directory is the game's root directory. |
-| GDDirectory GDDirectory.GetGDDirectory(string) | Gets the specified directory.(example: <kbd>res://folder</kbd>, <kbd>user://folder</kbd>, <kbd>C://temp/folder</kbd>) |
+| static GDDirectory GDDirectory.[GetGDDirectory()](#getgddirectory) | Gets the <kbd>res://</kbd> directory. The <kbd>res://</kbd> directory is the game's root directory. |
+| static GDDirectory GDDirectory.GetGDDirectory(string) | Gets the specified directory.(example: <kbd>res://folder</kbd>, <kbd>user://folder</kbd>, <kbd>C://temp/folder</kbd>) |
 | GDFile GDDirectory.GetFile(string, bool:false) | Gets a specific file in the directory. |
 | GDFile[] GDDirectory.GetFiles(bool:false) | Gets all files in the directory. |
 | GDDirectory[] GDDirectory.GetDirectories() | Gets all subdirectories of the directory. |

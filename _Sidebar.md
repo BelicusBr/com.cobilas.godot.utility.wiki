@@ -5,4 +5,7 @@
 - - [IYield Classes](CoroutineManager#iyield-classes)
 - - [Stop coroutines](CoroutineManager#Stop-coroutines)
 - [GDDirectory](GDDirectory)
-- - [GDDirectory.GetGDDirectory()](GDDirectory.md#getgddirectory)
+- - [GDDirectory.GetGDDirectory()](GDDirectory#getgddirectory)
+- - [GDFile](GDDirectory#gdfile)
+- - - [GDFile.Read()](GDDirectory#read)
+- - - [GDFile.Write(byte[])](GDDirectory#writebyte)

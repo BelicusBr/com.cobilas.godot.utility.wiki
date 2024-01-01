@@ -1,3 +1,4 @@
+### Inherits: `GDFileBase`
 The `GDDirectory` class obtains all or part of the directories present in the game.
 
 | Properties | Description |
@@ -21,4 +22,62 @@ The `GDDirectory` class obtains all or part of the directories present in the ga
 | GDDirectory GDDirectory.GetDirectory(string, bool:false) | Gets all subdirectories specified in the directory. |
 
 ### GetGDDirectory()
-dahfjhdajjskcvakdhvfhdsiufhsdhushgihsdfhuahufhbsxhc
+#### Description
+Gets the <kbd>res://</kbd> directory. The <kbd>res://</kbd> directory is the game's root directory.
+#### example:
+```c#
+public static void MainTest() {
+    using (GDDirectory dir = GDDirectory.GetGDDirectory()) {
+        //Here you can enter the file name with or without the extension.
+        //filetest or filetest.txt
+        GDFile file = dir.GetFile("filetest");
+        if (file != null)
+            GD.Print(file.Read());
+    }
+}
+```
+## GDFile
+### Inherits: `GDFileBase`
+The `GDFile` class represents the file.
+
+| Methods | Description |
+|---|---|
+| string GDFile.[Read()](#read) | File reading method. |
+| void GDFile.[Write(byte[])](#writebyte) | File writing method. |
+| Resource GDFile.Load() | Allows you to upload a file as a resource. |
+| T GDFile.Load<T>() | Allows you to load a file as a resource in a generic way. |
+
+### Read()
+#### Description
+File reading method.
+#### Return (string)
+Returns the text contained in the file.
+#### example:
+```c#
+public static void MainTest() {
+    using (GDDirectory dir = GDDirectory.GetGDDirectory()) {
+        //Here you can enter the file name with or without the extension.
+        //filetest or filetest.txt
+        GDFile file = dir.GetFile("filetest");
+        if (file != null)
+            GD.Print(file.Read());
+    }
+}
+```
+### Write(byte[])
+#### Description
+File writing method.
+#### Parameter (byte[] buffer)
+The parameter is text converted into a list of bytes.
+#### example:
+```c#
+public static void MainTest() {
+    using (GDDirectory dir = GDDirectory.GetGDDirectory()) {
+        //Here you can enter the file name with or without the extension.
+        //filetest or filetest.txt
+        GDFile file = dir.GetFile("filetest");
+        if (file != null)
+            file.Write(Encoding.UTF8.GetBytes("A, a zé da manga"));
+    }
+}
+```

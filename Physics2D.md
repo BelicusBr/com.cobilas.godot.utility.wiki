@@ -4,7 +4,7 @@
 | static bool [RayCastCircle(Camera2D, Vector2, float, CollisionObject2D[], uint, out Hit2D)](#raycastcirclecamera2d-vector2-float-collisionobject2d-uint-out-hit2d) | Creates a collision circle to return a first collision. |
 | static bool [RayCastAllCircle(Camera2D, Vector2, float, CollisionObject2D[], uint, List<Hit2D>)](#raycastallcirclecamera2d-vector2-float-collisionobject2d-uint-listhit2d) | Creates a collision circle to return a list of collisions. |
 | static bool [RayCastBox(Camera2D, Vector2, Vector2, CollisionObject2D[], uint, out Hit2D)](#raycastboxcamera2d-vector2-vector2-collisionobject2d-out-hit2d) | Create a collision box to return a first collision. |
-| static bool [RayCastAllBox(Camera2D, Vector2, Vector2, CollisionObject2D[], uint, List<Hit2D>)](#raycastboxcamera2d-vector2-vector2-collisionobject2d-listhit2d) | Create a collision box to return a collisions list. |
+| static bool [RayCastAllBox(Camera2D, Vector2, Vector2, CollisionObject2D[], uint, List<Hit2D>)](#raycastallboxcamera2d-vector2-vector2-collisionobject2d-listhit2d) | Create a collision box to return a collisions list. |
 | static bool [RayCastHit(Camera2D, Vector2, CollisionObject2D[], uint, out Hit2D)](#raycasthitcamera2d-vector2-collisionobject2d-uint-out-hit2d) | Creates a collision point to return a first collision. |
 | static bool [RayCastHitAll(Camera2D, Vector2, CollisionObject2D[], uint, List<Hit2D>)](#raycasthitallcamera2d-vector2-collisionobject2d-listhit2d) | Creates a collision point to return a list of collisions. |
 | static bool [RayCast(Camera2D, Vector2, Vector2, CollisionObject2D[], uint, out RayHit2D)](#raycastcamera2d-vector2-vector2-collisionobject2d-uint-out-hit2d) | Creates a ray that returns a collision. |
@@ -129,7 +129,7 @@ public static void MainTest() {
     }
 }
 ```
-## RayCastBox(Camera2D, Vector2, Vector2, CollisionObject2D[], List&lt;Hit2D&gt;)
+## RayCastAllBox(Camera2D, Vector2, Vector2, CollisionObject2D[], List&lt;Hit2D&gt;)
 ##### Description
 Create a collision box to return a collisions list.
 ##### Parameter:Camera2D camera

@@ -39,7 +39,7 @@ public static void MainTest() {
         ignoreCol2
         ignoreCol3
     }
-    if (RayCastCircle(cam, mousePosition, 25f, exclude, 2U, out Hit2D hit)) {
+    if (Physics2D.RayCastCircle(cam, mousePosition, 25f, exclude, 2U, out Hit2D hit)) {
         GD.Print(hit.ID);
         GD.Print(hit.RID);
         GD.Print(hit.Collision);
@@ -79,7 +79,7 @@ public static void MainTest() {
         ignoreCol2
         ignoreCol3
     }
-    if (RayCastAllCircle(cam, mousePosition, 25f, exclude, 2U, list)) {
+    if (Physics2D.RayCastAllCircle(cam, mousePosition, 25f, exclude, 2U, list)) {
         foreach(var hit in list) {
             GD.Print(hit.ID);
             GD.Print(hit.RID);
@@ -120,7 +120,7 @@ public static void MainTest() {
         ignoreCol2
         ignoreCol3
     }
-    if (RayCastBox(cam, mousePosition, Vector2.One * 25f, exclude, 2U, out Hit2D hit)) {
+    if (Physics2D.RayCastBox(cam, mousePosition, Vector2.One * 25f, exclude, 2U, out Hit2D hit)) {
         GD.Print(hit.ID);
         GD.Print(hit.RID);
         GD.Print(hit.Collision);
@@ -160,7 +160,7 @@ public static void MainTest() {
         ignoreCol2
         ignoreCol3
     }
-    if (RayCastAllBox(cam, mousePosition, Vector2.One * 25f, exclude, 2U, list)) {
+    if (Physics2D.RayCastAllBox(cam, mousePosition, Vector2.One * 25f, exclude, 2U, list)) {
         foreach(var hit in list) {
             GD.Print(hit.ID);
             GD.Print(hit.RID);
@@ -199,7 +199,7 @@ public static void MainTest() {
         ignoreCol2
         ignoreCol3
     }
-    if (RayCastHit(cam, mousePosition, exclude, 2U, out Hit2D hit)) {
+    if (Physics2D.RayCastHit(cam, mousePosition, exclude, 2U, out Hit2D hit)) {
         GD.Print(hit.ID);
         GD.Print(hit.RID);
         GD.Print(hit.Collision);
@@ -237,7 +237,7 @@ public static void MainTest() {
         ignoreCol2
         ignoreCol3
     }
-    if (RayCastHitAll(cam, mousePosition, exclude, 2U, list)) {
+    if (Physics2D.RayCastHitAll(cam, mousePosition, exclude, 2U, list)) {
         foreach(var hit in list) {
             GD.Print(hit.ID);
             GD.Print(hit.RID);
@@ -278,7 +278,7 @@ public static void MainTest() {
         ignoreCol2
         ignoreCol3
     }
-    if (RayCast(cam, mousePosition, Vector2.Up * 25f, exclude, 2U, out Hit2D hit)) {
+    if (Physics2D.RayCast(cam, mousePosition, Vector2.Up * 25f, exclude, 2U, out Hit2D hit)) {
         GD.Print(hit.ID);
         GD.Print(hit.RID);
         GD.Print(hit.Collision);

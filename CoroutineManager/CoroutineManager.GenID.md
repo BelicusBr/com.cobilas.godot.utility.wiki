@@ -1,4 +1,4 @@
-# [CoroutineManager](CoroutineManager2.md).GenID() Method
+# [CoroutineManager](CoroutineManager2).GenID() Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \

@@ -1,4 +1,4 @@
-# [CoroutineManager](CoroutineManager2.md).StartCoroutine([IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2)) Method
+# [CoroutineManager](CoroutineManager2).StartCoroutine([IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2)) Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \

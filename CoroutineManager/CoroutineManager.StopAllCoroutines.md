@@ -1,4 +1,4 @@
-# [CoroutineManager](CoroutineManager2.md).StopAllCoroutines() Method
+# [CoroutineManager](CoroutineManager2).StopAllCoroutines() Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \

@@ -1,4 +1,4 @@
-# [CoroutineManager](CoroutineManager2).StopCoroutine([Coroutine](Coroutine)) Method
+# [CoroutineManager](CoroutineManager2).StopCoroutine([Coroutine](/com.cobilas.godot.utility.wiki/Coroutine/Coroutine.md)) Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \

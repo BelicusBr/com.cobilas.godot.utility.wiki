@@ -1,4 +1,4 @@
-# [Cobilas Godot Utility](https://www.nuget.org/packages/Cobilas.Godot.Utility/)
+# [Cobilas Godot Utility](Home)
 - [RunTimeInitialization](RunTimeInitialization)
 - - [RunTimeInitializationClass](RunTimeInitialization#RunTimeInitializationClass)
 - [CoroutineManager](CoroutineManager)

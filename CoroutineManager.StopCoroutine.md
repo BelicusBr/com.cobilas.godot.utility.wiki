@@ -1,19 +1,15 @@
-# [CoroutineManager](CoroutineManager2.md).StartCoroutine([IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2)) Method
+# [CoroutineManager](CoroutineManager2.md).StopCoroutine([Coroutine](Coroutine.md)) Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \
- Starts a collating process from an [IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2).
+Ends a coroutine process from an open coroutine.
 
  ```c#
-     public static Coroutine StartCoroutine(System.Collections.IEnumerator enumerator)
+    public static void StopCoroutine(Cobilas.GodotEngine.Utility.Coroutine Coroutine)
  ```
- __Applies__
-- Godot 3.5 or higher
-- .NET Framework 4.7.2 or higher
-- .NET Standard 2.1 or higher
  ## Parameters
- `enumerator` [IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2) \
- This is where the coroutine will be assigned to be initialized.
+ `Coroutine` [Coroutine](Coroutine.md) \
+ This parameter will receive the coroutine that is active in order to force its completion.
 
  # Examples
  ```c#
@@ -30,6 +26,11 @@ __Namespace__: Cobilas.GodotEngine.Utility \
             coroutine1 = CoroutineManager.StartCoroutine(Coroutine1());
             coroutine2 = CoroutineManager.StartCoroutine(Coroutine2());
             coroutine3 = CoroutineManager.StartCoroutine(Coroutine3());
+
+            //Here the coroutines that were started will be forcibly terminated.
+            CoroutineManager.StopCoroutine(coroutine1);
+            CoroutineManager.StopCoroutine(coroutine2);
+            CoroutineManager.StopCoroutine(coroutine3);
         }
 
         private IEnumerator Corroutine1() {
@@ -52,3 +53,10 @@ __Namespace__: Cobilas.GodotEngine.Utility \
     }
  }
  ```
+
+ ### Applies
+| Product | Versions |
+|--|--|
+| Godot | 3.5 |
+| .NET Framework | 4.7.2 or higher |
+| .NET Standard | 2.1 or higher |

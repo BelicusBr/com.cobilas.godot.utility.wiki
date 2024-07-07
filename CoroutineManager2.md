@@ -23,7 +23,7 @@ __Attributes__: RunTimeInitializationClass
 |---|---|
 | [StartCoroutine(IEnumerator)](CoroutineManager.StartCoroutine.md) | Starts a collating process from an [IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2). |
 | [StopCoroutine(Coroutine)](CoroutineManager.StopCoroutine.md) | Ends a coroutine process from an open coroutine. |
-| [StopAllCoroutines()](CoroutineManager.StopAllCoroutines.md) | Ends all open Coroutines. |
+| [StopAllCoroutines()](#CoroutineManager.StopAllCoroutines.md) | Ends all open Coroutines. |
 | [GenID()](CoroutineManager.GenID.md) | Generates an ID to be used in a coroutine. |
 
 ### Applies

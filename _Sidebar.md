@@ -1,7 +1,7 @@
 # [Cobilas Godot Utility](Home)
 - [RunTimeInitialization](RunTimeInitialization)
 - - [RunTimeInitializationClass](RunTimeInitialization#RunTimeInitializationClass)
-- [CoroutineManager](CoroutineManager)
+- [CoroutineManager](CoroutineManager/CoroutineManager)
 - - [IYield Classes](CoroutineManager#iyield-classes)
 - - [Stop coroutines](CoroutineManager#Stop-coroutines)
 - [Extension](Extension)

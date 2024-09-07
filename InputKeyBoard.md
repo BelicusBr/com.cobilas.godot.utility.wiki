@@ -1,4 +1,5 @@
 The `InputKeyBoard` represents keyboard and mouse input.
+
 | Properties | Description |
 |---|---|
 | static int MouseIndex { get; } | Gets the index of the mouse trigger that is pressed. |

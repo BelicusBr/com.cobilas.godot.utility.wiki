@@ -13,26 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CoroutineManager/CoroutineManager.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "cc7afc2b7ba2aa58",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_Sidebar.md",
+                "file": "Mod/Class.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Mod/Class.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Mod/Class.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Mod/Class.md"
               }
             }
           }
@@ -159,23 +146,28 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "cc7afc2b7ba2aa58",
+  "active": "c02a6d7edfd190bb",
   "lastOpenFiles": [
+    "Mod/Item class.md",
+    "Mod/Class.md",
+    "Coroutine/Coroutine.md",
+    "Coroutine/Sem título.md",
+    "Mod",
+    "CoroutineManager/CoroutineManager.md",
+    "InputKeyBoard.md",
+    "Home.md",
+    "RunTimeInitialization.md",
+    "Sem título.canvas",
+    "_Sidebar.md",
     "GDDirectory.md",
     "Extension.md",
     "CoroutineManager/CoroutineManager.StopCoroutine.md",
     "CoroutineManager/CoroutineManager.StopAllCoroutines.md",
     "CoroutineManager/CoroutineManager.StartCoroutine.md",
-    "CoroutineManager/CoroutineManager.md",
     "CoroutineManager/CoroutineManager.GenID.md",
-    "Coroutine/Coroutine.md",
     "Coroutine/Coroutine.Coroutine.md",
-    "RunTimeInitialization.md",
     "Physics2D.md",
-    "InputKeyBoard.md",
-    "Home.md",
     "CoroutineManager2.md",
-    "Screen.md",
-    "_Sidebar.md"
+    "Screen.md"
   ]
 }

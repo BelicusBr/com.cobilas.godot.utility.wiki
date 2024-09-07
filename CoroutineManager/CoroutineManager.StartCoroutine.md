@@ -1,4 +1,4 @@
-# [CoroutineManager](CoroutineManager2).StartCoroutine([IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2)) Method
+# [CoroutineManager](CoroutineManager).StartCoroutine([IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2)) Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \
@@ -49,9 +49,10 @@ __Namespace__: Cobilas.GodotEngine.Utility \
  }
  ```
 
- ### Applies
-| Product | Versions |
-|--|--|
-| Godot | 3.5 |
+### Applies to
+| Product        | Versions        |
+| -------------- | --------------- |
+| Godot          | 3.5             |
 | .NET Framework | 4.7.2 or higher |
-| .NET Standard | 2.1 or higher |
+| .NET Standard  | 2.1 or higher   |
+| Package        | 1.0.0 or higher |

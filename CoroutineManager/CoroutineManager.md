@@ -19,16 +19,17 @@ __Attributes__: RunTimeInitializationClass
 - IYieldCoroutine is the base interface for Yield interfaces.
 
 # Methods
-| Method | Description |
-|---|---|
+| Method                                                         | Description                                                                                                                                            |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [StartCoroutine(IEnumerator)](CoroutineManager.StartCoroutine) | Starts a collating process from an [IEnumerator](https://learn.microsoft.com/en-us/dotnet/api/system.collections.ienumerator?view=netframework-4.7.2). |
-| [StopCoroutine(Coroutine)](CoroutineManager.StopCoroutine) | Ends a coroutine process from an open coroutine. |
-| [StopAllCoroutines()](CoroutineManager.StopAllCoroutines) | Ends all open Coroutines. |
-| [GenID()](CoroutineManager.GenID) | Generates an ID to be used in a coroutine. |
+| [StopCoroutine(Coroutine)](CoroutineManager.StopCoroutine)     | Ends a coroutine process from an open coroutine.                                                                                                       |
+| [StopAllCoroutines()](CoroutineManager.StopAllCoroutines)      | Ends all open Coroutines.                                                                                                                              |
+| [GenID()](CoroutineManager.GenID)                              | Generates an ID to be used in a coroutine.                                                                                                             |
 
-### Applies
-| Product | Versions |
-|--|--|
-| Godot | 3.5 |
+### Applies to
+| Product        | Versions        |
+| -------------- | --------------- |
+| Godot          | 3.5             |
 | .NET Framework | 4.7.2 or higher |
-| .NET Standard | 2.1 or higher |
+| .NET Standard  | 2.1 or higher   |
+| Package        | 1.0.0 or higher |

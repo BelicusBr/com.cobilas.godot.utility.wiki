@@ -1,4 +1,4 @@
-# [CoroutineManager](CoroutineManager2).GenID() Method
+# [CoroutineManager](CoroutineManager).GenID() Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \
@@ -33,9 +33,10 @@ Generates an ID to be used in a coroutine.
  }
  ```
 
- ### Applies
-| Product | Versions |
-|--|--|
-| Godot | 3.5 |
+### Applies to
+| Product        | Versions        |
+| -------------- | --------------- |
+| Godot          | 3.5             |
 | .NET Framework | 4.7.2 or higher |
-| .NET Standard | 2.1 or higher |
+| .NET Standard  | 2.1 or higher   |
+| Package        | 1.0.0 or higher |

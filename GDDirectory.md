@@ -1,14 +1,14 @@
 ### Inherits: `GDFileBase`
 The `GDDirectory` class obtains all or part of the directories present in the game.
 
-| Properties | Description |
-|---|---|
-| string GDFileBase.Path | Gets the full path of the file or directory. |
-| string GDFileBase.Name | Gets the name of the file or directory. |
-| int GDDirectory.Count | Gets the subdirectory number. |
-| GDFileBase GDFileBase.Parent | Gets the parent directory. |
-| GDFileAttributes GDFileBase.Attribute | Gets the attribute of the file or directory. |
-| string GDFileBase.NameWithoutExtension | Gets the name without the file extension. |
+| Properties                             | Description                                  |
+| -------------------------------------- | -------------------------------------------- |
+| string GDFileBase.Path                 | Gets the full path of the file or directory. |
+| string GDFileBase.Name                 | Gets the name of the file or directory.      |
+| int GDDirectory.Count                  | Gets the subdirectory number.                |
+| GDFileBase GDFileBase.Parent           | Gets the parent directory.                   |
+| GDFileAttributes GDFileBase.Attribute  | Gets the attribute of the file or directory. |
+| string GDFileBase.NameWithoutExtension | Gets the name without the file extension.    |
 
 | Methods | Description |
 |---|---|

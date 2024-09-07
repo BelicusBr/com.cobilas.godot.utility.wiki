@@ -1,4 +1,4 @@
-# [CoroutineManager](CoroutineManager2).StopAllCoroutines() Method
+# [CoroutineManager](CoroutineManager).StopAllCoroutines() Method
 ## Definition
 __Namespace__: Cobilas.GodotEngine.Utility \
  \
@@ -49,9 +49,10 @@ Ends all open Coroutines.
  }
  ```
 
- ### Applies
-| Product | Versions |
-|--|--|
-| Godot | 3.5 |
+### Applies to
+| Product        | Versions        |
+| -------------- | --------------- |
+| Godot          | 3.5             |
 | .NET Framework | 4.7.2 or higher |
-| .NET Standard | 2.1 or higher |
+| .NET Standard  | 2.1 or higher   |
+| Package        | 1.0.0 or higher |
